@@ -1,0 +1,18 @@
+{
+  "name": "sync-wa2-save",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "init": "node src/cli.mjs init",
+    "verify": "node src/cli.mjs verify",
+    "status": "node src/cli.mjs status",
+    "pull": "node src/cli.mjs pull",
+    "push": "node src/cli.mjs push",
+    "watch": "node src/cli.mjs watch"
+  }
+}

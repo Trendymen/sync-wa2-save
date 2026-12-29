@@ -1,0 +1,30 @@
+{
+  "remoteUrl": "git@gitee.com:your-username/wa2-saves.git",
+  "branch": "main",
+  "pcSaveDir": "C:\\Users\\YourUser\\Documents\\Leaf\\WHITE ALBUM2 Extended Edition",
+  "pcBackupRoot": "C:\\path\\to\\sync-wa2-save\\.runtime\\backups",
+  "repoDir": "C:\\path\\to\\sync-wa2-save\\.runtime\\save-repo",
+  "stateFile": "C:\\path\\to\\sync-wa2-save\\.runtime\\state.json",
+  "lockFile": "C:\\path\\to\\sync-wa2-save\\.runtime\\sync.lock",
+  "logDir": "C:\\path\\to\\sync-wa2-save\\.runtime\\logs",
+  "gitExe": "C:\\Program Files\\Git\\bin\\git.exe",
+  "sshExe": "C:\\Program Files\\Git\\usr\\bin\\ssh.exe",
+  "sshKeyPath": "C:\\Users\\YourUser\\.ssh\\id_rsa",
+  "knownHostsPath": "C:\\path\\to\\sync-wa2-save\\.runtime\\ssh\\known_hosts",
+  "gitAuthorName": "YourName",
+  "gitAuthorEmail": "you@example.com",
+  "debounceMs": 4000,
+  "stabilityChecks": 2,
+  "stabilityIntervalMs": 800,
+  "stabilityMaxRetries": 5,
+  "fallbackScanIntervalMs": 30000,
+  "networkRetryBaseMs": 15000,
+  "networkRetryMaxMs": 300000,
+  "lockWaitTimeoutMs": 15000,
+  "lockStaleTimeoutMs": 120000,
+  "keepBackups": 10,
+  "gameProcesses": [
+    "WA2.exe",
+    "WA2_JP.exe"
+  ]
+}

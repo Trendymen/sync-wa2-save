@@ -1,0 +1,6 @@
+.runtime/
+.superpowers/
+node_modules/
+*.log
+*.sav
+*.exe
